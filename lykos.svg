@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-labelledby="title desc">
+  <title id="title">LYKOS — Application security</title>
+  <desc id="desc">Static analysis for Express.js. A green beam sweeps over a faceted silver wolf against a black background.</desc>
+  <defs>
+    <radialGradient id="night" cx="76%" cy="48%" r="58%">
+      <stop stop-color="#252b27"/><stop offset=".55" stop-color="#121416"/><stop offset="1" stop-color="#090a0c"/>
+    </radialGradient>
+    <linearGradient id="steel" x2=".35" y2="1">
+      <stop stop-color="#fff"/><stop offset=".35" stop-color="#b7bec3"/><stop offset=".65" stop-color="#f7f9fb"/><stop offset="1" stop-color="#79818c"/>
+    </linearGradient>
+    <linearGradient id="shade" x2=".85" y2=".55">
+      <stop stop-color="#69737a"/><stop offset="1" stop-color="#141719"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#c8f542" stop-opacity="0"/><stop offset=".5" stop-color="#e1ff87"/><stop offset="1" stop-color="#c8f542" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail" x2="0" y2="1">
+      <stop stop-color="#c8f542" stop-opacity="0"/><stop offset="1" stop-color="#c8f542" stop-opacity=".18"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#96a29a" opacity=".3"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/>
+    </linearGradient>
+    <mask id="mesh"><rect x="476" width="724" height="390" fill="url(#fade)"/></mask>
+    <filter id="glow" x="-100%" y="-200%" width="300%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="face">
+      <!-- Ear, brow and outer ruff -->
+      <path fill="url(#steel)" d="M0-89 -44-85 -113-139 -108-48 -124 10 -101 1 -132 65 -91 50 -99 91 -62 77 -22 129 0 141Z"/>
+      <path fill="#101316" d="M-102-117 -99-49 -58-80Z"/>
+      <path fill="#868e97" d="M-102-117 -83-67 -99-49Z"/>
+      <path fill="#363d42" d="M-99-49 -44-85 -74-42 -113-8Z"/>
+      <path fill="#fff" d="M-113-139 -44-85 -56-80Z M-108-48 -99-49 -124 10Z"/>
+      <path fill="#818b93" d="M-101 1 -74-42 -48-20 -91 50 -132 65Z"/>
+      <path fill="#41494d" d="M-91 50 -50 5 -62 77 -99 91Z"/>
+      <path fill="#f4f6f6" d="M-99 91 -48 39 -62 77Z"/>
+      <path fill="url(#shade)" d="M0-89 -44-85 -74-42 -27-13 0 61Z"/>
+      <path fill="#181d20" d="M0-89 -28-54 -16-16 0 28Z"/>
+      <path fill="#f2f4f5" d="M-44-85 -74-42 -92-21 -50-43 -21-9 -37-56Z"/>
+      <path fill="#b4bbc1" d="M-92-21 -50-43 -21-9 -60-26Z"/>
+      <!-- Eye socket and cheek -->
+      <path fill="#080a0c" d="M-98-23 -58-30 -20-6 -12 48 -54 73 -46 35 -72 8 -53 12Z"/>
+      <path fill="#e4e8ea" d="M-91 50 -72 8 -46 35 -73 26Z"/>
+      <path fill="#868f97" d="M-72 8 -38 17 -23 62 -46 35Z"/>
+      <path fill="#c8f542" id="eye" d="M-64-15 -30-4 -26 5 -47 1Z"/>
+      <use xlink:href="#eye" class="pulse" filter="url(#glow)"/>
+      <!-- Bridge, muzzle and jaw -->
+      <path fill="#272d30" d="M0 28 -21-9 -29 59 -62 77 -22 129 0 141Z"/>
+      <path fill="url(#steel)" d="M-21-9 -15 59 -45 77 -32 96 -55 73 -33 49Z"/>
+      <path fill="#abb3b9" d="M-15 59 0 28 0 69 -37 92Z"/>
+      <path fill="#f7f8f8" d="M-15 59 -45 77 -32 96 -3 92 0 69Z"/>
+      <path fill="#090c0e" d="M0 68 -22 71 -17 83 0 94Z M0 92 -32 96 -13 112 0 115Z"/>
+      <path fill="#d7dce0" d="M0 115 -13 112 -27 104 -12 124 0 128Z"/>
+    </g>
+    <style>
+      @keyframes spin { to { transform:rotate(360deg) } }
+      @keyframes sweep {
+        0% { transform:translateY(-160px); opacity:0 }
+        10%,48% { opacity:1 }
+        58%,100% { transform:translateY(160px); opacity:0 }
+      }
+      @keyframes light { 0%,22%,65%,100% {opacity:.25} 30%,45% {opacity:1} }
+      .orbit {animation:spin 36s linear infinite}
+      .sweep {animation:sweep 5s ease-in-out infinite}
+      .pulse {animation:light 5s ease-in-out infinite}
+      @media (prefers-reduced-motion:reduce) {
+        .orbit,.sweep,.pulse {animation:none}
+        .sweep {opacity:0}
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="390" fill="url(#night)"/>
+  <rect width="1200" height="390" fill="url(#grid)" mask="url(#mesh)"/>
+  <g transform="translate(914 195)">
+    <g fill="none" stroke="#424a46">
+      <circle r="228" opacity=".5"/><circle r="190" stroke-dasharray="1 6" stroke-width="6"/>
+      <circle r="173"/><circle r="158" stroke-dasharray="2 8"/>
+      <path d="M-280 0H-146M146 0H280M0-195V-157M0 157V195"/>
+      <g class="orbit">
+        <circle r="173" stroke="#b7dc58" stroke-dasharray="51 221 11 260.5" stroke-width="2"/>
+        <circle r="4" cx="173" stroke="none" fill="#c8f542"/>
+        <circle r="4" cx="-173" stroke="none" fill="#c8f542"/>
+      </g>
+    </g>
+    <use xlink:href="#face"/><use xlink:href="#face" transform="scale(-1 1)"/>
+    <g class="sweep">
+      <path fill="url(#trail)" d="M-132-52H132L156 0H-156Z"/>
+      <rect x="-208" y="-1" width="416" height="2" fill="url(#beam)"/>
+    </g>
+  </g>
+  <g transform="translate(76 0)">
+    <path fill="#c8f542" d="M0 102 8 82H16L8 102ZM13 102 21 82H29L21 102ZM26 102 34 82H42L34 102Z"/>
+    <text x="58" y="99" font-family="Consolas,monospace" font-weight="bold" font-size="20" letter-spacing="3" fill="#c8f542">APPLICATION SECURITY</text>
+    <g fill="#f5f6f6" transform="translate(0 136)">
+      <path d="M0 0H30V82H88V108H0Z"/>
+      <path d="M74 0H109L133 39 157 0H191L148 66V108H118V66Z"/>
+      <path d="M201 0H231V43L270 0H307L260 50 310 108H271L231 61V108H201Z"/>
+      <path fill-rule="evenodd" d="M366-2C400-2 424 20 424 54S400 110 366 110 308 88 308 54 332-2 366-2ZM366 25C349 25 339 37 339 54S349 83 366 83 393 71 393 54 383 25 366 25Z"/>
+      <path d="M435 95 448 73Q468 86 486 86Q503 86 503 78C503 60 437 76 437 34Q437-2 484-2Q511-2 530 11L517 33Q500 22 483 22Q467 22 467 30C467 47 533 33 533 74Q533 110 485 110Q454 110 435 95Z"/>
+    </g>
+    <text x="0" y="307" font-family="Segoe UI,Arial,sans-serif" font-size="32" fill="#c5cacf">Static analysis for Express.js</text>
+  </g>
+</svg>
