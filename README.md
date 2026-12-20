@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="docs/readme/lykos.svg" width="100%" alt="LYKOS — Static application security analysis for Express.js">
+  <img src="./lykos.svg" width="100%" alt="LYKOS — Static application security analysis for Express.js">
 </h1>
 
 <p align="center">
@@ -16,7 +16,7 @@ LYKOS is a final-year project with a **Python CLI** for offline analysis and a *
 
 ## Workflow
 
-<img src="docs/readme/workflow.svg" width="100%" alt="Import source files, analyze routes, review proposed changes and verify the result">
+<img src="./workflow.svg" width="100%" alt="Import source files, analyze routes, review proposed changes and verify the result">
 
 | Step | What you can do |
 | --- | --- |
@@ -44,7 +44,9 @@ Both routes come from the same file. **An unknown route still needs review**, ev
 
 ## Quickstart
 
-Use PowerShell from the repository root with Python 3.10–3.12 installed. The example uses Python 3.10 and the bundled fixture. It requires no API key, model weights or running Express server.
+The setup and test commands require the full LYKOS source tree, including `backend/` and `lib/`. If you only have the README and two SVGs, you can view the project overview and animations here.
+
+Open PowerShell in the source root with Python 3.10–3.12 installed. The example uses Python 3.10 and the bundled fixture. It requires no API key, model weights or running Express server.
 
 ```powershell
 py -3.10 -m venv .venv
@@ -76,7 +78,7 @@ flutter pub get
 flutter run -d windows
 ```
 
-The [desktop launcher](lib/core/process/backend_service.dart) checks `http://127.0.0.1:8000/health` and starts the [FastAPI backend](backend/main.py) if needed. Open **Projects → Select folder** to load a local workspace.
+The desktop launcher checks `http://127.0.0.1:8000/health` and starts the FastAPI backend if needed. Open **Projects → Select folder** to load a local workspace.
 
 The desktop app has separate integrations for repository imports, model assistance and runtime testing. The offline guarantee above applies to the CLI rules engine. Only review code and systems you own or have permission to assess.
 
@@ -112,12 +114,12 @@ flutter test
 
 | Area | Entry point |
 | --- | --- |
-| Desktop navigation and state | [Flutter app](lib/app.dart) · [Workspace](lib/shared/widgets/desktop_scaffold.dart) |
-| Project review | [Projects](lib/features/projects/presentation/projects_screen.dart) · [Editor](lib/features/editor/presentation/editor_screen.dart) |
+| Desktop navigation and state | `lib/app.dart` · `lib/shared/widgets/desktop_scaffold.dart` |
+| Project review | `lib/features/projects/` · `lib/features/editor/` |
 | Local analysis | `backend/lykos/pipeline.py` · `backend/lykos/auth_contract.py` |
 | Report format | `backend/lykos/contract/scan_result.schema.json` |
 | Evaluation | `training/dataset_card.md` · `training/results/summary.md` |
-| Milestone notes | [Progress](PROGRESS.md) · `phases/RTM_45.md` · `phases/design/ASSETS.md` |
+| Milestone notes | `PROGRESS.md` · `phases/RTM_45.md` · `phases/design/ASSETS.md` |
 
 </details>
 
