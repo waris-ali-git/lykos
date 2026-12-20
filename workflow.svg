@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 232" width="1200" height="232" role="img" aria-labelledby="title desc">
+  <title id="title">The LYKOS review workflow</title>
+  <desc id="desc">Import source files, analyze code, review a proposed edit and verify the result. A pulse travels between the four steps.</desc>
+  <defs>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#191c1f"/><stop offset="1" stop-color="#0c0e10"/>
+    </linearGradient>
+    <linearGradient id="streak">
+      <stop stop-color="#c8f542" stop-opacity="0"/><stop offset="1" stop-color="#c8f542"/>
+    </linearGradient>
+    <g id="node">
+      <circle r="54" fill="url(#ink)" stroke="#373c40" stroke-width="1.5"/>
+      <circle r="62" fill="none" stroke="#535a54" stroke-dasharray="1 7" stroke-width="3"/>
+    </g>
+    <g id="track">
+      <path d="M0 0H176" stroke="#3c4344" stroke-width="2" stroke-dasharray="4 5"/>
+      <path d="M165-6 172 0 165 6" stroke="#888e8b" stroke-width="2" fill="none"/>
+    </g>
+    <g id="packet">
+      <rect x="-48" y="-1.5" width="48" height="3" fill="url(#streak)"/>
+      <circle r="4" fill="#d6ff69"/>
+    </g>
+    <style>
+      @keyframes travel {
+        0% {opacity:0;transform:translateX(0)}
+        3%,21% {opacity:1}
+        25%,100% {opacity:0;transform:translateX(170px)}
+      }
+      @keyframes ring {
+        0% {opacity:.88;transform:scale(.9)}
+        24%,100% {opacity:0;transform:scale(1.13)}
+      }
+      .dash {animation:travel 8s linear infinite}
+      .halo {animation:ring 8s ease-out infinite}
+      .b {animation-delay:-6s}
+      .c {animation-delay:-4s}
+      .d {animation-delay:-2s}
+      @media (prefers-reduced-motion:reduce) { .dash,.halo {animation:none;opacity:0} }
+    </style>
+  </defs>
+  <rect width="1200" height="232" fill="#0a0b0d"/>
+  <g transform="translate(0 93)">
+    <g transform="translate(212)">
+      <use xlink:href="#track"/><g class="dash"><use xlink:href="#packet"/></g>
+    </g>
+    <g transform="translate(512)">
+      <use xlink:href="#track"/><g class="dash b"><use xlink:href="#packet"/></g>
+    </g>
+    <g transform="translate(812)">
+      <use xlink:href="#track"/><g class="dash c"><use xlink:href="#packet"/></g>
+    </g>
+    <g stroke="#f2f4f5" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none">
+      <g transform="translate(150)">
+        <use xlink:href="#node"/>
+        <circle class="halo" r="60" stroke="#c8f542" stroke-width="2"/>
+        <path d="M-27 14V-16Q-27-21-22-21H-9L-2-14H20Q25-14 25-9V-6M-27 14Q-27 20-21 20H18Q22 20 23 16L29-5H-21Z"/>
+        <path d="M-6 8H10M4 2 10 8 4 14" stroke="#c8f542"/>
+      </g>
+      <g transform="translate(450)">
+        <use xlink:href="#node"/>
+        <circle class="halo b" r="60" stroke="#c8f542" stroke-width="2"/>
+        <circle cx="-5" cy="-5" r="22"/><path d="M11 11 27 27" stroke-width="6"/>
+        <path d="M-10-12 -17-5 -10 2M0-12 7-5 0 2" stroke="#c8f542" stroke-width="3.5"/>
+      </g>
+      <g transform="translate(750)">
+        <use xlink:href="#node"/>
+        <circle class="halo c" r="60" stroke="#c8f542" stroke-width="2"/>
+        <rect x="-23" y="-26" width="46" height="52" rx="6"/>
+        <path d="M-12-10H0M-12 9H0M-6 3V15" stroke="#c8f542" stroke-width="3.5"/>
+        <path d="M8-10H13M8 9H13" stroke="#8b939e" stroke-width="3"/>
+      </g>
+      <g transform="translate(1050)">
+        <use xlink:href="#node"/>
+        <circle class="halo d" r="60" stroke="#c8f542" stroke-width="2"/>
+        <path d="M0-27Q10-20 23-18V-3Q23 16 0 28Q-23 16-23-3V-18Q-10-20 0-27Z"/>
+        <path d="M-11-1 -3 7 12-9" stroke="#c8f542"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="#f2f4f5">
+    <text x="150" y="198">Import</text><text x="450" y="198">Analyze</text>
+    <text x="750" y="198">Review</text><text x="1050" y="198">Verify</text>
+  </g>
+</svg>
